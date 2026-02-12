@@ -1,0 +1,52 @@
+.tech-stack {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.stack-title {
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+  color: var(--text-muted);
+}
+
+.tech-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icon-box {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  transition: var(--transition);
+}
+
+.icon-box img {
+  width: 40px;
+  height: 40px;
+}
+
+.tech-item:hover .icon-box {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.tech-item span {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
